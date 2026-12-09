@@ -1,20 +1,20 @@
 {
-  "name": "django_admin_autocomplete_filter",
-  "package": "django-admin-autocomplete-filter",
-  "version": "1.0.0",
-  "title": "مكتبة django_admin_autocomplete_filter — مكتبة admin_auto_filters للغة APL للغة APL",
-  "description": "مكتبة admin_auto_filters للغة APL. كلمات عربية للغة APL تلف حزمة admin_auto_filters.",
-  "entry": "django_admin_autocomplete_filter_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-admin-autocomplete-filter"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_admin_autocomplete_filter"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_admin_autocomplete_filter"
+ "name": "django_admin_autocomplete_filter",
+ "package": "django-admin-autocomplete-filter",
+ "version": "1.0.0",
+ "title": "مكتبة django_admin_autocomplete_filter للغة APL",
+ "description": "مكتبة admin_auto_filters للغة APL. كلمات عربية للغة APL تلف حزمة admin_auto_filters.",
+ "entry": "django_admin_autocomplete_filter_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-admin-autocomplete-filter"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_admin_autocomplete_filter"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_admin_autocomplete_filter"
 }
